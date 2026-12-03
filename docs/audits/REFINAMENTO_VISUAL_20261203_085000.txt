@@ -1,0 +1,1261 @@
+=== VIDEOS DISPONIVEIS ===
+
+Name              Length LastWriteTime
+----              ------ -------------
+hero-gisele.mp4 13428854 26/11/2026 12:22:25
+
+
+
+
+
+========== src\app\page.tsx ==========
+import Image from "next/image";
+
+const services = [
+  {
+    number: "01",
+    title: "Noivas",
+    description:
+      "Uma produÃ§Ã£o pensada para valorizar sua beleza e acompanhar um dos momentos mais especiais da sua histÃ³ria.",
+    image: "/images/casamentos/noivas.jpg",
+    tag: "BRIDAL BEAUTY",
+  },
+  {
+    number: "02",
+    title: "Debutantes",
+    description:
+      "Uma maquiagem especial para celebrar uma ocasiÃ£o Ãºnica, respeitando seu estilo e sua personalidade.",
+    image: "/images/casamentos/debut.jpg",
+    tag: "SPECIAL MOMENTS",
+  },
+  {
+    number: "03",
+    title: "Formaturas",
+    description:
+      "Uma produÃ§Ã£o elegante para celebrar conquistas e registrar momentos que merecem ser lembrados.",
+    image: "/images/casamentos/1.jpg",
+    tag: "CELEBRATION",
+  },
+  {
+    number: "04",
+    title: "Eventos especiais",
+    description:
+      "Beleza e acabamento em harmonia com a ocasiÃ£o, o visual e a identidade de cada mulher.",
+    image: "/images/casamentos/eventos.jpg",
+    tag: "OCCASION MAKEUP",
+  },
+];
+
+const portfolio = [
+  { image: "2.jpg", title: "Beleza em detalhes", category: "MAKEUP" },
+  { image: "3.jpg", title: "ElegÃ¢ncia natural", category: "BEAUTY" },
+  { image: "4.jpg", title: "Uma ocasiÃ£o especial", category: "EVENT" },
+  { image: "5.jpg", title: "EssÃªncia e beleza", category: "MAKEUP" },
+  { image: "6.jpg", title: "ProduÃ§Ã£o sofisticada", category: "BEAUTY" },
+  { image: "7.jpg", title: "Momentos Ãºnicos", category: "EVENT" },
+  { image: "8.jpg", title: "Detalhes que encantam", category: "MAKEUP" },
+  { image: "9.jpg", title: "Beleza com personalidade", category: "BEAUTY" },
+  { image: "10.jpg", title: "ElegÃ¢ncia em cada detalhe", category: "MAKEUP" },
+  { image: "12.jpg", title: "Sua beleza, sua essÃªncia", category: "BEAUTY" },
+  { image: "teste1.jpg", title: "ProduÃ§Ã£o especial", category: "MAKEUP" },
+  { image: "teste2.jpg", title: "Beleza e expressÃ£o", category: "BEAUTY" },
+  { image: "teste3.jpg", title: "Um momento para vocÃª", category: "MAKEUP" },
+];
+
+export default function Home() {
+  return (
+    <main>
+      <section className="premium-hero" id="inicio">
+        <video
+          className="premium-hero__video"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/images/casamentos/noivas.jpg"
+          aria-label="VÃ­deo de apresentaÃ§Ã£o do trabalho de maquiagem"
+        >
+          <source src="/videos/hero-gisele.mp4" type="video/mp4" />
+        </video>
+
+        <div className="premium-hero__overlay" />
+
+        <div className="hero-topline">
+          <span>BEAUTY Â· ELEGANCE Â· IDENTITY</span>
+          <span>MAKEUP ARTISTRY</span>
+        </div>
+
+        <div className="hero-content">
+          <span className="eyebrow hero-eyebrow">
+            A SUA BELEZA, EM SUA MELHOR VERSÃƒO
+          </span>
+
+          <h1>
+            Gisele
+            <em>Oliveira.</em>
+          </h1>
+
+          <div className="hero-divider">
+            <span />
+            <span>BEAUTY ARTIST</span>
+            <span />
+          </div>
+
+          <p>
+            Beleza que revela sua essÃªncia.
+            <br />
+            ElegÃ¢ncia que permanece.
+          </p>
+
+          <a
+            href="https://wa.me/5551982247250"
+            target="_blank"
+            rel="noreferrer"
+            className="button-light"
+          >
+            ConheÃ§a meu trabalho <span>â†—</span>
+          </a>
+        </div>
+
+        <div className="hero-bottomline">
+          <span>MAKEUP WITH PERSONALITY</span>
+          <a href="#sobre">DESCUBRA MAIS â†“</a>
+          <span>PORTFOLIO Â· 2026</span>
+        </div>
+      </section>
+
+      <section className="intro-section section-pad" id="sobre">
+        <div className="intro-image-wrap">
+          <div className="intro-image">
+            <Image
+              src="/images/casamentos/about%20gi.jpg"
+              alt="Gisele Oliveira"
+              fill
+              priority
+              sizes="(max-width: 800px) 90vw, 48vw"
+            />
+          </div>
+          <span className="image-note">BEAUTY WITH PURPOSE</span>
+        </div>
+
+        <div className="intro-copy">
+          <span className="eyebrow">UM OLHAR SOBRE A BELEZA</span>
+          <h2>
+            Sua beleza.
+            <br />
+            <em>Sua identidade.</em>
+          </h2>
+
+          <div className="gold-line" />
+
+          <p>
+            A maquiagem vai alÃ©m da transformaÃ§Ã£o. Ã‰ uma forma de expressÃ£o,
+            cuidado e valorizaÃ§Ã£o daquilo que torna cada mulher Ãºnica.
+          </p>
+
+          <p>
+            Cada produÃ§Ã£o Ã© uma oportunidade de destacar sua personalidade,
+            respeitar suas escolhas e criar uma experiÃªncia especial.
+          </p>
+
+          <a href="#portfolio" className="text-link">
+            Explore o portfÃ³lio <span>â†—</span>
+          </a>
+
+          <span className="intro-signature">Gisele Oliveira</span>
+        </div>
+      </section>
+
+      <section className="services-section section-pad" id="servicos">
+        <div className="section-heading">
+          <div>
+            <span className="eyebrow">BELEZA PARA CADA OCASIÃƒO</span>
+            <h2>
+              ExperiÃªncias
+              <br />
+              <em>que marcam.</em>
+            </h2>
+          </div>
+
+          <p>
+            Cada ocasiÃ£o merece uma produÃ§Ã£o especial. Descubra as experiÃªncias
+            de beleza e encontre a proposta ideal para seu momento.
+          </p>
+        </div>
+
+        <div className="services-grid">
+          {services.map((service) => (
+            <article className="service-card" key={service.number}>
+              <a
+                href="https://wa.me/5551982247250"
+                target="_blank"
+                rel="noreferrer"
+                className="service-card__link"
+                aria-label={`Consultar disponibilidade para ${service.title}`}
+              >
+                <div className="service-card__image">
+                  <Image
+                    src={service.image}
+                    alt={`Maquiagem para ${service.title}`}
+                    fill
+                    sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 25vw"
+                  />
+                  <span className="service-number">{service.number}</span>
+                  <span className="service-arrow">â†—</span>
+                </div>
+
+                <div className="service-card__content">
+                  <span className="eyebrow">{service.tag}</span>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                </div>
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="manifesto-section">
+        <span className="eyebrow">THE ART OF BEAUTY</span>
+        <h2>
+          NÃ£o Ã© sobre mudar quem vocÃª Ã©.
+          <br />
+          <em>Ã‰ sobre revelar o que jÃ¡ existe.</em>
+        </h2>
+        <span className="manifesto-decoration">G.O.</span>
+      </section>
+
+      <section className="portfolio-section section-pad" id="portfolio">
+        <div className="section-heading portfolio-heading">
+          <div>
+            <span className="eyebrow">TRABALHOS SELECIONADOS</span>
+            <h2>
+              Beleza em
+              <br />
+              <em>cada detalhe.</em>
+            </h2>
+          </div>
+          <p>
+            Um olhar sobre produÃ§Ãµes, estilos e momentos. Uma seleÃ§Ã£o de
+            trabalhos que expressam diferentes formas de beleza.
+          </p>
+        </div>
+
+        <div className="portfolio-grid">
+          {portfolio.map((item, index) => (
+            <figure
+              className={`portfolio-item portfolio-item--${(index % 6) + 1}`}
+              key={item.image}
+            >
+              <div className="portfolio-item__image">
+                <Image
+                  src={`/images/casamentos/${item.image}`}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw"
+                />
+              </div>
+              <figcaption>
+                <span>{item.category}</span>
+                <strong>{item.title}</strong>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      <section className="film-section">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/images/casamentos/noivas.jpg"
+        >
+          <source src="/videos/hero-gisele.mp4" type="video/mp4" />
+        </video>
+        <div className="film-overlay" />
+        <div className="film-content">
+          <span className="eyebrow">A BEAUTY EXPERIENCE</span>
+          <h2>
+            Beleza em
+            <br />
+            <em>movimento.</em>
+          </h2>
+          <p>Descubra uma experiÃªncia pensada para valorizar vocÃª.</p>
+          <a href="#contato" className="button-light">
+            Vamos conversar <span>â†—</span>
+          </a>
+        </div>
+      </section>
+
+      <section className="contact-section section-pad" id="contato">
+        <div className="contact-decoration">G.O.</div>
+        <span className="eyebrow">SEU PRÃ“XIMO MOMENTO COMEÃ‡A AQUI</span>
+        <h2>
+          Vamos criar algo
+          <br />
+          <em>especial para vocÃª?</em>
+        </h2>
+        <p>
+          Entre em contato para conversar sobre sua ocasiÃ£o e consultar
+          disponibilidade.
+        </p>
+
+        <a
+          href="https://wa.me/5551982247250?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20consultar%20disponibilidade%20para%20uma%20produ%C3%A7%C3%A3o."
+          target="_blank"
+          rel="noreferrer"
+          className="button-dark"
+        >
+          Agendar pelo WhatsApp <span>â†—</span>
+        </a>
+
+        <span className="contact-caption">
+          ATENDIMENTO MEDIANTE AGENDAMENTO
+        </span>
+      </section>
+
+      <footer className="premium-footer">
+        <a href="#inicio" className="footer-brand">
+          Gisele Oliveira
+          <span>BEAUTY ARTIST</span>
+        </a>
+
+        <span className="footer-center">
+          BEAUTY Â· ELEGANCE Â· IDENTITY
+        </span>
+
+        <a
+          href="https://wa.me/5551982247250"
+          target="_blank"
+          rel="noreferrer"
+          className="footer-contact"
+        >
+          WhatsApp â†—
+        </a>
+
+        <div className="footer-bottom">
+          <span>Â© 2026 GISELE OLIVEIRA</span>
+          <a href="#inicio">VOLTAR AO TOPO â†‘</a>
+        </div>
+      </footer>
+    </main>
+  );
+}
+
+
+========== src\app\globals.css ==========
+@import "tailwindcss";
+
+:root {
+  --cream: #f5f1eb;
+  --paper: #faf8f4;
+  --champagne: #d6c1a0;
+  --gold: #a98b62;
+  --ink: #24211f;
+  --muted: #77716a;
+  --line: rgba(80, 65, 50, .18);
+  --serif: "Bodoni MT", "Didot", "Times New Roman", Georgia, serif;
+  --sans: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+img, video { display: block; }
+::selection { background: var(--champagne); color: var(--ink); }
+
+.section-pad {
+  padding: 120px max(7vw, 24px);
+}
+
+.eyebrow {
+  display: block;
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .25em;
+  line-height: 1.8;
+}
+
+.premium-header {
+  position: absolute;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 94px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.header-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.header-brand__name,
+.footer-brand {
+  font-family: var(--serif);
+  font-size: 25px;
+  letter-spacing: .015em;
+}
+
+.header-brand__caption {
+  font-size: 8px;
+  letter-spacing: .32em;
+}
+
+.header-navigation {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.header-navigation > a:not(.header-booking) {
+  font-size: 10px;
+  letter-spacing: .12em;
+  opacity: .88;
+  transition: opacity .25s;
+}
+
+.header-navigation > a:hover { opacity: .55; }
+
+.header-booking {
+  border: 1px solid rgba(255,255,255,.65);
+  padding: 13px 18px;
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+.header-booking span { margin-left: 12px; }
+
+.menu-toggle { display: none; }
+
+.premium-hero {
+  position: relative;
+  min-height: 780px;
+  height: min(100svh, 1000px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #29231f;
+  color: #fff;
+}
+
+.premium-hero__video,
+.premium-hero__overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.premium-hero__video {
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.premium-hero__overlay {
+  background:
+    linear-gradient(90deg, rgba(20,16,13,.45), rgba(20,16,13,.12) 55%, rgba(20,16,13,.28)),
+    linear-gradient(0deg, rgba(15,12,10,.45), transparent 45%, rgba(15,12,10,.25));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 130px 24px 100px;
+  text-align: center;
+}
+
+.hero-eyebrow { color: #e6d5bc; }
+
+.hero-content h1 {
+  margin: 22px 0 16px;
+  font-family: var(--serif);
+  font-size: clamp(76px, 12vw, 166px);
+  font-weight: 400;
+  line-height: .77;
+  letter-spacing: -.065em;
+}
+
+.hero-content h1 em {
+  display: block;
+  margin-top: 15px;
+  color: #e5d2b7;
+  font-weight: 400;
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 34px auto 22px;
+  color: #e5d2b7;
+  font-size: 9px;
+  letter-spacing: .34em;
+}
+
+.hero-divider span:first-child,
+.hero-divider span:last-child {
+  width: 38px;
+  height: 1px;
+  background: #d4bd9e;
+}
+
+.hero-content > p {
+  color: rgba(255,255,255,.86);
+  font-family: var(--serif);
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 1.55;
+}
+
+.button-light,
+.button-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  min-height: 54px;
+  padding: 0 26px;
+  margin-top: 25px;
+  font-size: 10px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  transition: background .3s, color .3s, transform .3s;
+}
+
+.button-light {
+  border: 1px solid rgba(255,255,255,.75);
+  color: #fff;
+}
+
+.button-light:hover {
+  background: #fff;
+  color: var(--ink);
+  transform: translateY(-3px);
+}
+
+.hero-topline,
+.hero-bottomline {
+  position: absolute;
+  z-index: 3;
+  left: 7%;
+  right: 7%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255,255,255,.78);
+  font-size: 8px;
+  letter-spacing: .2em;
+}
+
+.hero-topline { top: 125px; }
+.hero-bottomline { bottom: 35px; }
+.hero-bottomline a { color: #e5d2b7; }
+
+.intro-section {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 11%;
+  background: var(--cream);
+}
+
+.intro-image-wrap { position: relative; }
+
+.intro-image {
+  position: relative;
+  height: 640px;
+  overflow: hidden;
+  background: #e4d9cb;
+}
+
+.intro-image img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.image-note {
+  position: absolute;
+  right: -30px;
+  bottom: 28px;
+  padding: 16px 20px;
+  background: var(--paper);
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: .2em;
+}
+
+.intro-copy h2,
+.section-heading h2,
+.contact-section h2 {
+  margin: 22px 0;
+  font-family: var(--serif);
+  font-size: clamp(48px, 6vw, 78px);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.045em;
+}
+
+.intro-copy h2 em,
+.section-heading h2 em,
+.contact-section h2 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.gold-line {
+  width: 54px;
+  height: 1px;
+  margin: 30px 0;
+  background: var(--gold);
+}
+
+.intro-copy p,
+.section-heading > p {
+  max-width: 470px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.text-link {
+  display: inline-flex;
+  gap: 24px;
+  margin-top: 23px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--gold);
+  color: var(--ink);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.intro-signature {
+  display: block;
+  margin-top: 55px;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 29px;
+  font-style: italic;
+}
+
+.services-section { background: var(--paper); }
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 65px;
+}
+
+.section-heading h2 { margin-bottom: 0; }
+
+.section-heading > p {
+  max-width: 350px;
+  margin-bottom: 8px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.service-card__image {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  background: #e7ded4;
+}
+
+.service-card__image img,
+.portfolio-item__image img {
+  object-fit: cover;
+  transition: transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
+.service-card__link:hover .service-card__image img,
+.portfolio-item:hover img { transform: scale(1.055); }
+
+.service-number,
+.service-arrow {
+  position: absolute;
+  z-index: 2;
+  color: white;
+  font-size: 11px;
+}
+
+.service-number { top: 17px; left: 17px; }
+.service-arrow { right: 17px; bottom: 17px; font-size: 20px; }
+
+.service-card__content { padding: 24px 4px 10px; }
+
+.service-card__content h3 {
+  margin: 9px 0;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.service-card__content p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.manifesto-section {
+  position: relative;
+  min-height: 410px;
+  padding: 110px 24px;
+  overflow: hidden;
+  background: #292521;
+  color: #fff;
+  text-align: center;
+}
+
+.manifesto-section .eyebrow { color: var(--champagne); }
+
+.manifesto-section h2 {
+  position: relative;
+  z-index: 1;
+  margin: 30px auto 0;
+  font-family: var(--serif);
+  font-size: clamp(34px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.manifesto-section h2 em {
+  color: #d8c3a5;
+  font-weight: 400;
+}
+
+.manifesto-decoration {
+  position: absolute;
+  right: 4%;
+  bottom: -90px;
+  color: rgba(255,255,255,.035);
+  font-family: var(--serif);
+  font-size: 300px;
+}
+
+.portfolio-section { background: var(--cream); }
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 210px;
+  gap: 13px;
+}
+
+.portfolio-item {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #e4d9cb;
+}
+
+.portfolio-item__image {
+  position: absolute;
+  inset: 0;
+}
+
+.portfolio-item figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 35px 17px 16px;
+  background: linear-gradient(transparent, rgba(20,15,12,.72));
+  color: #fff;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .3s, transform .3s;
+}
+
+.portfolio-item:hover figcaption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portfolio-item figcaption span {
+  font-size: 8px;
+  letter-spacing: .2em;
+}
+
+.portfolio-item figcaption strong {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.portfolio-item--1,
+.portfolio-item--6,
+.portfolio-item--11 { grid-row: span 2; }
+
+.portfolio-item--3,
+.portfolio-item--9 { grid-column: span 2; }
+
+.film-section {
+  position: relative;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #29231f;
+  color: #fff;
+}
+
+.film-section > video,
+.film-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.film-section > video {
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.film-overlay {
+  background: linear-gradient(90deg, rgba(20,16,13,.78), rgba(20,16,13,.18));
+}
+
+.film-content {
+  position: relative;
+  z-index: 2;
+  width: min(650px, 85%);
+  margin-left: 12%;
+  padding: 90px 0;
+}
+
+.film-content .eyebrow { color: var(--champagne); }
+
+.film-content h2 {
+  margin: 22px 0;
+  font-family: var(--serif);
+  font-size: clamp(56px, 7vw, 88px);
+  font-weight: 400;
+  line-height: .95;
+}
+
+.film-content h2 em { color: #e1c9a8; }
+
+.film-content p {
+  color: rgba(255,255,255,.8);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.contact-section {
+  position: relative;
+  overflow: hidden;
+  background: #eee7dd;
+  text-align: center;
+}
+
+.contact-section .eyebrow { color: var(--gold); }
+
+.contact-section h2 {
+  position: relative;
+  z-index: 1;
+  margin-top: 27px;
+}
+
+.contact-section > p {
+  max-width: 450px;
+  margin: 25px auto;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.button-dark {
+  background: var(--ink);
+  color: #fff;
+}
+
+.button-dark:hover {
+  background: var(--gold);
+  transform: translateY(-3px);
+}
+
+.contact-decoration {
+  position: absolute;
+  top: 20px;
+  right: 3%;
+  color: rgba(169,139,98,.07);
+  font-family: var(--serif);
+  font-size: 260px;
+  pointer-events: none;
+}
+
+.contact-caption {
+  display: block;
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: .2em;
+}
+
+.premium-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 50px 7% 22px;
+  background: #25221f;
+  color: #fff;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-brand span {
+  font-family: var(--sans);
+  font-size: 8px;
+  letter-spacing: .25em;
+}
+
+.footer-center {
+  color: #c5b59f;
+  font-size: 8px;
+  letter-spacing: .18em;
+  text-align: center;
+}
+
+.footer-contact {
+  justify-self: end;
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+
+.footer-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,.15);
+  color: #bdb5ac;
+  font-size: 8px;
+  letter-spacing: .15em;
+}
+
+@media (max-width: 1100px) {
+  .section-pad { padding: 95px 5%; }
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-card__image { height: 430px; }
+  .intro-section { gap: 7%; }
+  .intro-image { height: 550px; }
+  .portfolio-grid { grid-auto-rows: 180px; }
+}
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: 70px; }
+
+  .premium-header {
+    position: absolute;
+    height: 76px;
+    padding: 0 23px;
+  }
+
+  .header-brand__name { font-size: 23px; }
+
+  .menu-toggle {
+    position: relative;
+    z-index: 55;
+    display: flex;
+    width: 44px;
+    height: 44px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid rgba(255,255,255,.55);
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 18px;
+    height: 1px;
+    background: #fff;
+    transition: transform .25s;
+  }
+
+  .is-open .menu-toggle span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .is-open .menu-toggle span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  .header-navigation {
+    position: fixed;
+    z-index: 54;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    background: #28231f;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity .3s, visibility .3s, transform .3s;
+  }
+
+  .is-open .header-navigation {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .header-navigation > a:not(.header-booking) {
+    font-family: var(--serif);
+    font-size: 30px;
+    letter-spacing: 0;
+  }
+
+  .header-booking { margin-top: 12px; }
+
+  .premium-hero {
+    min-height: 690px;
+    height: 94svh;
+    max-height: 900px;
+  }
+
+  .premium-hero__video { object-position: 58% center; }
+
+  .premium-hero__overlay {
+    background:
+      linear-gradient(0deg, rgba(15,12,10,.6), rgba(15,12,10,.15) 65%, rgba(15,12,10,.35));
+  }
+
+  .hero-content { padding: 110px 15px 90px; }
+  .hero-content h1 { font-size: clamp(70px, 17vw, 112px); }
+  .hero-topline { top: 100px; }
+  .hero-topline,
+  .hero-bottomline { left: 22px; right: 22px; font-size: 7px; }
+  .hero-topline span:last-child,
+  .hero-bottomline span:last-child { display: none; }
+  .hero-bottomline { bottom: 23px; }
+
+  .section-pad { padding: 76px 24px; }
+
+  .intro-section {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .intro-image { height: min(115vw, 540px); }
+  .image-note { right: 0; }
+  .intro-copy h2,
+  .section-heading h2,
+  .contact-section h2 { font-size: clamp(48px, 12vw, 66px); }
+
+  .section-heading {
+    display: block;
+    margin-bottom: 38px;
+  }
+
+  .section-heading > p { margin-top: 24px; }
+
+  .services-grid { gap: 30px 14px; }
+  .service-card__image { height: 280px; }
+  .service-card__content { padding-top: 17px; }
+  .service-card__content h3 { font-size: 25px; }
+  .service-card__content p { font-size: 10px; }
+
+  .manifesto-section { min-height: 330px; padding: 85px 22px; }
+  .manifesto-section h2 { font-size: clamp(34px, 8vw, 48px); }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 220px;
+    gap: 9px;
+  }
+
+  .portfolio-item--3,
+  .portfolio-item--9 { grid-column: span 1; }
+
+  .portfolio-item figcaption {
+    opacity: 1;
+    transform: none;
+    padding: 30px 10px 12px;
+  }
+
+  .portfolio-item figcaption strong { font-size: 15px; }
+  .portfolio-item figcaption span { font-size: 7px; }
+
+  .film-section { min-height: 500px; }
+  .film-section > video { object-position: 60% center; }
+  .film-overlay { background: rgba(20,16,13,.48); }
+  .film-content { width: 88%; margin-left: 7%; }
+  .film-content h2 { font-size: 64px; }
+
+  .contact-decoration { font-size: 150px; top: 0; }
+  .premium-footer { grid-template-columns: 1fr 1fr; padding: 40px 24px 20px; }
+  .footer-center { display: none; }
+  .footer-bottom { grid-column: 1 / -1; }
+}
+
+@media (max-width: 420px) {
+  .hero-content h1 { font-size: 70px; }
+  .hero-divider { gap: 10px; font-size: 8px; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .service-card__image { height: 235px; }
+  .portfolio-grid { grid-auto-rows: 180px; }
+  .film-content h2 { font-size: 54px; }
+  .footer-brand { font-size: 21px; }
+  .footer-bottom { font-size: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+
+========== src\components\site-header.tsx ==========
+"use client";
+
+import { useState } from "react";
+
+const navigation = [
+  { label: "InÃ­cio", href: "#inicio" },
+  { label: "Sobre", href: "#sobre" },
+  { label: "ExperiÃªncias", href: "#servicos" },
+  { label: "PortfÃ³lio", href: "#portfolio" },
+  { label: "Contato", href: "#contato" },
+];
+
+export default function SiteHeader() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <header className={`premium-header ${open ? "is-open" : ""}`}>
+      <a
+        href="#inicio"
+        className="header-brand"
+        onClick={() => setOpen(false)}
+        aria-label="Gisele Oliveira â€” inÃ­cio"
+      >
+        <span className="header-brand__name">Gisele Oliveira</span>
+        <span className="header-brand__caption">BEAUTY ARTIST</span>
+      </a>
+
+      <button
+        type="button"
+        className="menu-toggle"
+        aria-label={open ? "Fechar menu" : "Abrir menu"}
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+      >
+        <span />
+        <span />
+      </button>
+
+      <nav className="header-navigation" aria-label="NavegaÃ§Ã£o principal">
+        {navigation.map((item) => (
+          <a
+            key={item.href}
+            href={item.href}
+            onClick={() => setOpen(false)}
+          >
+            {item.label}
+          </a>
+        ))}
+
+        <a
+          className="header-booking"
+          href="https://wa.me/5551982247250"
+          target="_blank"
+          rel="noreferrer"
+          onClick={() => setOpen(false)}
+        >
+          Agendar horÃ¡rio <span>â†—</span>
+        </a>
+      </nav>
+    </header>
+  );
+}
+
+
+========== src\app\layout.tsx ==========
+import type { Metadata } from "next";
+import SiteHeader from "@/components/site-header";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Gisele Oliveira | Maquiagem Profissional",
+  description:
+    "ConheÃ§a o trabalho de Gisele Oliveira. Maquiagem para noivas, debutantes, formaturas e ocasiÃµes especiais. Entre em contato e consulte disponibilidade.",
+  applicationName: "Gisele Oliveira Beauty",
+  openGraph: {
+    title: "Gisele Oliveira | Beauty Artist",
+    description:
+      "Beleza que revela sua essÃªncia. ElegÃ¢ncia que permanece.",
+    type: "website",
+    locale: "pt_BR",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="pt-BR">
+      <body>
+        <SiteHeader />
+        {children}
+      </body>
+    </html>
+  );
+}

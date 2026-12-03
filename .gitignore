@@ -1,0 +1,25 @@
+﻿node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.log
+.env
+.env.local
+.env.*.local
+.vercel/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Protecao adicional para publicacao
+backups/
+.env*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Pagina HTML antiga, mantida apenas localmente
+/public/images/casamentos/index.html
