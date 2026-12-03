@@ -48,7 +48,7 @@ export default function AppointmentRequestForm() {
       "Entendo que esta é uma solicitação e que o horário depende da confirmação da profissional.",
     ].join("\n");
 
-    const url = `https://wa.me/5551982247250?text=${encodeURIComponent(text)}`;
+    const url = `https://wa.me/5551982247520?text=${encodeURIComponent(text)}`;
     window.open(url, "_blank", "noopener,noreferrer");
   }
 

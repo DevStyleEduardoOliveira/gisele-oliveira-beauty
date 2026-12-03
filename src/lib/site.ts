@@ -1,11 +1,11 @@
-﻿export const siteConfig = {
+export const siteConfig = {
   name: "Gisele Oliveira",
   brand: "GISELE OLIVEIRA",
   subtitle: "Maquiagem Profissional",
   description:
     "Realce sua beleza com maquiagem profissional, elegancia e cuidado em cada detalhe.",
-  whatsapp: "5551982247250",
-  whatsappDisplay: "(51) 98224-7250",
+  whatsapp: "5551982247520",
+  whatsappDisplay: "(51) 98224-7520",
   theme: {
     champagne: "#D8C2A0",
     champagneLight: "#F1E6D7",

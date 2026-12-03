@@ -1229,3 +1229,195 @@ img, video { display: block; }
     mask-image: none;
   }
 }
+
+
+/* MOBILE UX FIX - GISELE OLIVEIRA - 2026 */
+
+@media (max-width: 760px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .section-pad {
+    padding-left: clamp(18px, 5vw, 28px);
+    padding-right: clamp(18px, 5vw, 28px);
+  }
+
+  /* PORTFOLIO: rolagem manual por toque */
+
+  .portfolio-marquee {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    mask-image: none;
+    touch-action: pan-x pan-y;
+    cursor: grab;
+  }
+
+  .portfolio-marquee::-webkit-scrollbar {
+    display: none;
+  }
+
+  .portfolio-marquee__track {
+    display: flex;
+    width: max-content;
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .portfolio-marquee__group {
+    flex: 0 0 auto;
+    gap: 12px;
+    padding-right: 12px;
+  }
+
+  .portfolio-slide {
+    flex: 0 0 min(82vw, 340px);
+    width: min(82vw, 340px);
+    height: clamp(300px, 105vw, 390px);
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
+  }
+
+  /* FORMULÁRIO: prevenir zoom automático no iOS */
+
+  .appointment-section {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .appointment-section__heading {
+    position: static;
+    min-width: 0;
+  }
+
+  .appointment-form {
+    width: 100%;
+    min-width: 0;
+    padding: clamp(20px, 5vw, 28px);
+    box-sizing: border-box;
+  }
+
+  .appointment-form__grid {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .appointment-form__grid > label {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .appointment-form input,
+  .appointment-form select,
+  .appointment-form textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    box-sizing: border-box;
+    font-size: 16px !important;
+    line-height: 1.4;
+    -webkit-appearance: none;
+    appearance: none;
+    scroll-margin-bottom: 30px;
+  }
+
+  .appointment-form textarea {
+    min-height: 125px;
+    resize: vertical;
+  }
+
+  .appointment-submit {
+    min-height: 56px;
+    padding: 12px 16px;
+    font-size: 11px;
+    line-height: 1.5;
+    gap: 12px;
+  }
+
+  /* MELHORIAS DE TOQUE E INTERAÇÃO */
+
+  .button-light,
+  .button-dark,
+  .header-booking,
+  .appointment-submit,
+  .whatsapp-float {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    max-width: calc(100vw - 28px);
+    min-height: 52px;
+    padding: 0 16px;
+    z-index: 100;
+  }
+
+  .premium-footer {
+    padding-bottom: calc(25px + env(safe-area-inset-bottom));
+  }
+}
+
+/* CELULARES ESTREITOS */
+
+@media (max-width: 420px) {
+
+  .hero-content h1 {
+    font-size: clamp(52px, 14vw, 66px);
+  }
+
+  .section-heading h2,
+  .appointment-section__heading h2 {
+    overflow-wrap: break-word;
+  }
+
+  .services-grid {
+    gap: 12px;
+  }
+
+  .service-card__image {
+    height: 235px;
+  }
+
+  .portfolio-slide {
+    flex-basis: 84vw;
+    width: 84vw;
+  }
+
+  .appointment-form {
+    padding: 20px 16px;
+  }
+
+  .appointment-form__intro h3 {
+    font-size: 32px;
+  }
+
+  .whatsapp-float {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ACESSIBILIDADE: respeitar preferência por menos movimento */
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-marquee__track {
+    animation: none !important;
+  }
+}

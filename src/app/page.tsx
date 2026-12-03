@@ -184,7 +184,7 @@ export default function Home() {
           <span className="reviews-stars">★★★★★</span>
           <h3>A sua experiência também importa.</h3>
           <p>Este espaço será dedicado às avaliações reais de clientes da Gisele. Em breve, novas histórias e experiências compartilhadas por quem já viveu esse momento.</p>
-          <a href="https://wa.me/5551982247250?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20compartilhar%20minha%20experi%C3%AAncia." target="_blank" rel="noreferrer" className="text-link">Compartilhar experiência <span>↗</span></a>
+          <a href="https://wa.me/5551982247520?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20compartilhar%20minha%20experi%C3%AAncia." target="_blank" rel="noreferrer" className="text-link">Compartilhar experiência <span>↗</span></a>
         </div>
       </section>
 
@@ -214,20 +214,20 @@ export default function Home() {
         <span className="eyebrow">UM ATENDIMENTO PENSADO PARA VOCÊ</span>
         <h2>Vamos conversar<br /><em>sobre sua ocasião?</em></h2>
         <p>Se preferir, fale diretamente com a Gisele pelo WhatsApp.</p>
-        <a href="https://wa.me/5551982247250?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20consultar%20disponibilidade." target="_blank" rel="noreferrer" className="button-dark">Conversar pelo WhatsApp <span>↗</span></a>
+        <a href="https://wa.me/5551982247520?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20consultar%20disponibilidade." target="_blank" rel="noreferrer" className="button-dark">Conversar pelo WhatsApp <span>↗</span></a>
         <span className="contact-caption">ATENDIMENTO MEDIANTE AGENDAMENTO</span>
       </section>
 
       <footer className="premium-footer">
         <a href="#inicio" className="footer-brand">Gisele Oliveira<span>BEAUTY ARTIST</span></a>
         <span className="footer-center">BEAUTY · ELEGANCE · IDENTITY</span>
-        <a href="https://wa.me/5551982247250" target="_blank" rel="noreferrer" className="footer-contact">WhatsApp ↗</a>
+        <a href="https://wa.me/5551982247520" target="_blank" rel="noreferrer" className="footer-contact">WhatsApp ↗</a>
         <div className="footer-bottom"><span>© 2026 GISELE OLIVEIRA</span><a href="#inicio">VOLTAR AO TOPO ↑</a></div>
       </footer>
 
       <a
         className="whatsapp-float"
-        href="https://wa.me/5551982247250?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+        href="https://wa.me/5551982247520?text=Ol%C3%A1%2C%20Gisele!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
         target="_blank"
         rel="noreferrer"
         aria-label="Conversar com Gisele pelo WhatsApp"

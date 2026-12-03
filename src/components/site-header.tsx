@@ -49,7 +49,7 @@ export default function SiteHeader() {
 
         <a
           className="header-booking"
-          href="https://wa.me/5551982247250"
+          href="https://wa.me/5551982247520"
           target="_blank"
           rel="noreferrer"
           onClick={() => setOpen(false)}
